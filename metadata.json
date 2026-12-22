@@ -1,0 +1,6 @@
+{
+  "name": "VORTEX STREAM",
+  "description": "Plataforma de streaming de vídeo de alta performance com reprodução adaptativa 4K, perfis de criadores, vídeos curtos e painel administrativo completo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "VORTEX STREAM - Plataforma de Vídeos",
+  "short_name": "VORTEX",
+  "description": "Plataforma de streaming de alta velocidade com reprodução adaptativa 4K e vídeos curtos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#0B0B0B",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
